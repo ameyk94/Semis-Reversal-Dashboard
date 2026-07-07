@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 
 st.set_page_config(page_title="AI Chip Reversal Dashboard", layout="wide")
 
-TICKERS = ["TSM", "AVGO", "AMD", "NVDA", "RKLB", "MRVL", "CRWV", "ASTS"]
+TICKERS = ["TSM", "AVGO", "AMD", "NVDA", "RKLB", "MRVL", "CRWV", "ASTS","RDDT"]
 
 st.title("AI / Semiconductor Reversal Dashboard")
 st.caption("Daily check: is it time to buy ITM calls? Tracks moving averages, RSI, MACD, volume, and options signals.")
